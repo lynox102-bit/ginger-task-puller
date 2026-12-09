@@ -1,0 +1,4 @@
+# Runtime (Windows)
+pywinauto>=0.6.8
+# Build
+pyinstaller>=6.0

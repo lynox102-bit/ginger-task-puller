@@ -1,0 +1,24 @@
+# Personal / runtime data - never commit
+ginger_ids.json
+ginger_history.json
+ginger_error.log
+feedback/
+*.xlsx
+
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
+*.pem
+*.key
